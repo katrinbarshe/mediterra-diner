@@ -1220,9 +1220,41 @@ section,
   border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
 }
 
+.menu .menu-list-item.has-photo {
+  display: grid;
+  grid-template-columns: 86px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
 .menu .menu-list-item:last-child {
   padding-bottom: 0;
   border-bottom: 0;
+}
+
+.menu .menu-item-photo-link {
+  display: block;
+  width: 86px;
+  height: 86px;
+  border-radius: 8px;
+  cursor: zoom-in;
+}
+
+.menu .menu-item-photo-link:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 3px;
+}
+
+.menu .menu-item-photo {
+  width: 86px;
+  height: 86px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent-color), transparent 94%);
+}
+
+.menu .menu-item-body {
+  min-width: 0;
 }
 
 .menu .menu-item-heading {
@@ -1251,6 +1283,72 @@ section,
   line-height: 1.45;
 }
 
+.menu .menu-footnote {
+  margin: 32px 0 0;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+}
+
+.glightbox-clean .gslide-description {
+  background: var(--surface-color);
+}
+
+.glightbox-clean .gdesc-inner {
+  padding: 20px 22px;
+}
+
+.glightbox-clean .gslide-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  margin: 0 0 8px 0;
+  font-family: var(--default-font);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0;
+  color: var(--heading-color);
+}
+
+.glightbox-clean .gslide-title .menu-lightbox-price {
+  flex: 0 0 auto;
+  color: var(--accent-color);
+}
+
+.glightbox-clean .gslide-desc {
+  margin: 0;
+  font-family: var(--default-font);
+  font-size: 15px;
+  line-height: 1.45;
+  color: color-mix(in srgb, var(--default-color), transparent 35%);
+}
+
+.glightbox-mobile .glightbox-container .gslide-description {
+  background: var(--surface-color);
+}
+
+.glightbox-mobile .glightbox-container .gslide-title {
+  font-family: var(--default-font);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0;
+  color: var(--heading-color);
+}
+
+.glightbox-mobile .glightbox-container .gslide-title .menu-lightbox-price {
+  color: var(--accent-color);
+}
+
+.glightbox-mobile .glightbox-container .gslide-desc {
+  font-family: var(--default-font);
+  font-size: 15px;
+  line-height: 1.45;
+  color: color-mix(in srgb, var(--default-color), transparent 35%);
+}
+
 @media (max-width: 575px) {
   .menu .menu-category {
     padding: 22px;
@@ -1262,6 +1360,26 @@ section,
 
   .menu .menu-item-heading {
     font-size: 18px;
+  }
+
+  .glightbox-clean .gslide-title,
+  .glightbox-mobile .glightbox-container .gslide-title {
+    font-size: 18px;
+  }
+
+  .menu .menu-list-item.has-photo {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .menu .menu-item-photo-link {
+    width: 76px;
+    height: 76px;
+  }
+
+  .menu .menu-item-photo {
+    width: 76px;
+    height: 76px;
   }
 }
 
